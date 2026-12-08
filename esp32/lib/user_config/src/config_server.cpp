@@ -158,6 +158,7 @@ void handleSave() {
             .enabled_sensor) {
       case EnabledSensor_Teros12:
       case EnabledSensor_Teros21:
+      case EnabledSensor_Teros54:
         // SDI-12: Index field may hold an ASCII character indicating sensor
         // address.
 

@@ -10,6 +10,11 @@ firmware versions for a hardware version.
 
 ## Unreleased - 2026 - XX - XX
 
+### Added
+
+- TEROS 54 soil moisture profile probe (SDI-12), reporting volumetric water content and temperature at 15, 30, 45 and 60 cm [#349](https://github.com/jlab-sensing/ENTS-node-firmware/issues/349).
+- `SDI12StartMeasurement` and `SDI12GetData` to read the `aD0!` to `aD9!` responses of sensors that return more values than fit in a single data response [#349](https://github.com/jlab-sensing/ENTS-node-firmware/issues/349).
+
 ### Updated
 
 - Images and various improvements to the quickstart guide [#378](https://github.com/jlab-sensing/ENTS-node-firmware/pull/378).
