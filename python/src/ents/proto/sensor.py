@@ -205,6 +205,38 @@ def get_sensor_data(meas_type: int) -> dict:
             "name": "Voltage",
             "unit": "V",
         },
+        SensorType.TEROS54_VWC_D1: {
+            "name": "Volumetric Water Content (15 cm)",
+            "unit": "m3/m3",
+        },
+        SensorType.TEROS54_TEMP_D1: {
+            "name": "Temperature (15 cm)",
+            "unit": "C",
+        },
+        SensorType.TEROS54_VWC_D2: {
+            "name": "Volumetric Water Content (30 cm)",
+            "unit": "m3/m3",
+        },
+        SensorType.TEROS54_TEMP_D2: {
+            "name": "Temperature (30 cm)",
+            "unit": "C",
+        },
+        SensorType.TEROS54_VWC_D3: {
+            "name": "Volumetric Water Content (45 cm)",
+            "unit": "m3/m3",
+        },
+        SensorType.TEROS54_TEMP_D3: {
+            "name": "Temperature (45 cm)",
+            "unit": "C",
+        },
+        SensorType.TEROS54_VWC_D4: {
+            "name": "Volumetric Water Content (60 cm)",
+            "unit": "m3/m3",
+        },
+        SensorType.TEROS54_TEMP_D4: {
+            "name": "Temperature (60 cm)",
+            "unit": "C",
+        },
     }
 
     meta = SENSOR_DATA[SensorType.Value(meas_type)]

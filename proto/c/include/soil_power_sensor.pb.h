@@ -26,7 +26,8 @@ typedef enum _EnabledSensor {
     EnabledSensor_WATERMARK200SS = 11,
     EnabledSensor_WATERMARK200TS = 12,
     EnabledSensor_EDU0157 = 13,
-    EnabledSensor_ALSMPM2F = 14
+    EnabledSensor_ALSMPM2F = 14,
+    EnabledSensor_Teros54 = 15
 } EnabledSensor;
 
 typedef enum _Uploadmethod {
@@ -506,8 +507,8 @@ extern "C" {
 
 /* Helper constants for enums */
 #define _EnabledSensor_MIN EnabledSensor_Voltage
-#define _EnabledSensor_MAX EnabledSensor_ALSMPM2F
-#define _EnabledSensor_ARRAYSIZE ((EnabledSensor)(EnabledSensor_ALSMPM2F+1))
+#define _EnabledSensor_MAX EnabledSensor_Teros54
+#define _EnabledSensor_ARRAYSIZE ((EnabledSensor)(EnabledSensor_Teros54+1))
 const char *EnabledSensor_name(EnabledSensor v);
 
 #define _Uploadmethod_MIN Uploadmethod_LoRa

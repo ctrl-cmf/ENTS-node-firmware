@@ -214,6 +214,20 @@ class TestProtoSensor(unittest.TestCase):
 
         self.assertEqual(sensor_data, expected_data)
 
+    def test_get_sensor_data_teros54(self):
+        """Tests that every TEROS54 measurement type has name and unit."""
+
+        depths = {1: 15, 2: 30, 3: 45, 4: 60}
+
+        for idx, depth in depths.items():
+            vwc = get_sensor_data(f"TEROS54_VWC_D{idx}")
+            self.assertEqual(vwc["name"], f"Volumetric Water Content ({depth} cm)")
+            self.assertEqual(vwc["unit"], "m3/m3")
+
+            temp = get_sensor_data(f"TEROS54_TEMP_D{idx}")
+            self.assertEqual(temp["name"], f"Temperature ({depth} cm)")
+            self.assertEqual(temp["unit"], "C")
+
 
 if __name__ == "__main__":
     unittest.main()

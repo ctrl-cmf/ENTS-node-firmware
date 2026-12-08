@@ -128,6 +128,7 @@ const char *EnabledSensor_name(EnabledSensor v) {
         case EnabledSensor_WATERMARK200TS: return "WATERMARK200TS";
         case EnabledSensor_EDU0157: return "EDU0157";
         case EnabledSensor_ALSMPM2F: return "ALSMPM2F";
+        case EnabledSensor_Teros54: return "Teros54";
     }
     return "unknown";
 }

@@ -57,7 +57,16 @@ typedef enum _SensorType {
     SensorType_EDU0157_HUMIDITY = 30,
     /* * ALS-MPM-2F (TL-136 / GL-136) measurements */
     SensorType_ALSMPM2F_WATER_LEVEL = 31,
-    SensorType_ALSMPM2F_VOLTAGE = 32
+    SensorType_ALSMPM2F_VOLTAGE = 32,
+    /* * Teros54 profile probe, calibrated VWC and temperature at depth D1-D4 */
+    SensorType_TEROS54_VWC_D1 = 33,
+    SensorType_TEROS54_TEMP_D1 = 34,
+    SensorType_TEROS54_VWC_D2 = 35,
+    SensorType_TEROS54_TEMP_D2 = 36,
+    SensorType_TEROS54_VWC_D3 = 37,
+    SensorType_TEROS54_TEMP_D3 = 38,
+    SensorType_TEROS54_VWC_D4 = 39,
+    SensorType_TEROS54_TEMP_D4 = 40
 } SensorType;
 
 typedef enum _SensorError {
@@ -133,8 +142,8 @@ extern "C" {
 
 /* Helper constants for enums */
 #define _SensorType_MIN SensorType_NONE
-#define _SensorType_MAX SensorType_ALSMPM2F_VOLTAGE
-#define _SensorType_ARRAYSIZE ((SensorType)(SensorType_ALSMPM2F_VOLTAGE+1))
+#define _SensorType_MAX SensorType_TEROS54_TEMP_D4
+#define _SensorType_ARRAYSIZE ((SensorType)(SensorType_TEROS54_TEMP_D4+1))
 const char *SensorType_name(SensorType v);
 
 #define _SensorError_MIN SensorError_OK
