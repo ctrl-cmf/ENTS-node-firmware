@@ -40,6 +40,7 @@
 #include "tca9535.h"
 #include "teros12.h"
 #include "teros21.h"
+#include "teros54.h"
 #include "userConfig.h"
 #include "user_config.h"
 #include "waterFlowD10.h"
@@ -164,6 +165,10 @@ int main(void) {
     if (sensor == EnabledSensor_Teros21) {
       SensorsAdd(Teros21Measure, sensor_ctx);
       APP_LOG(TS_OFF, VLEVEL_M, "Teros21 Enabled!\n");
+    }
+    if (sensor == EnabledSensor_Teros54) {
+      SensorsAdd(Teros54Measure, sensor_ctx);
+      APP_LOG(TS_OFF, VLEVEL_M, "Teros54 Enabled!\n");
     }
     if (sensor == EnabledSensor_BME280) {
       BME280Init();
