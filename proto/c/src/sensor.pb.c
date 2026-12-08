@@ -56,6 +56,14 @@ const char *SensorType_name(SensorType v) {
         case SensorType_EDU0157_HUMIDITY: return "EDU0157_HUMIDITY";
         case SensorType_ALSMPM2F_WATER_LEVEL: return "ALSMPM2F_WATER_LEVEL";
         case SensorType_ALSMPM2F_VOLTAGE: return "ALSMPM2F_VOLTAGE";
+        case SensorType_TEROS54_VWC_D1: return "TEROS54_VWC_D1";
+        case SensorType_TEROS54_TEMP_D1: return "TEROS54_TEMP_D1";
+        case SensorType_TEROS54_VWC_D2: return "TEROS54_VWC_D2";
+        case SensorType_TEROS54_TEMP_D2: return "TEROS54_TEMP_D2";
+        case SensorType_TEROS54_VWC_D3: return "TEROS54_VWC_D3";
+        case SensorType_TEROS54_TEMP_D3: return "TEROS54_TEMP_D3";
+        case SensorType_TEROS54_VWC_D4: return "TEROS54_VWC_D4";
+        case SensorType_TEROS54_TEMP_D4: return "TEROS54_TEMP_D4";
     }
     return "unknown";
 }
