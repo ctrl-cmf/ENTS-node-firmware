@@ -390,6 +390,7 @@
             <option value="Current">ADS1219 Current</option>
             <option value="Teros12">Teros12 Soil Moisture Sensor</option>
             <option value="Teros21">Teros21 Soil Tensiometer</option>
+            <option value="Teros54">Teros54 Soil Moisture Profile Probe</option>
             <option value="BME280">BME280 Temperature, Humidity, Barometric Pressure</option>
             <option value="Phytos31">Phytos31 Leaf Wetness Sensor</option>
             <option value="SEN0308">SEN0308 Capacitive Soil Moisture Sensor</option>
@@ -440,6 +441,13 @@
         },
 
         Teros21: {
+          type: "sdi-12",
+          defaultIndex: "0",
+          validIndexes: [],
+          conflicts: []
+        },
+
+        Teros54: {
           type: "sdi-12",
           defaultIndex: "0",
           validIndexes: [],
