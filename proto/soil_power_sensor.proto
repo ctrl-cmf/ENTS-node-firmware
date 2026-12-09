@@ -507,7 +507,7 @@ enum EnabledSensor {
   WATERMARK200TS = 12;
   EDU0157 = 13;
   ALSMPM2F = 14;
-  Teros54 = 15;
+  Teros54 = 16;
 }
 
 enum Uploadmethod {

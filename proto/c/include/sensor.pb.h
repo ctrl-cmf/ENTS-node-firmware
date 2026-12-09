@@ -59,14 +59,14 @@ typedef enum _SensorType {
     SensorType_ALSMPM2F_WATER_LEVEL = 31,
     SensorType_ALSMPM2F_VOLTAGE = 32,
     /* * Teros54 profile probe, calibrated VWC and temperature at depth D1-D4 */
-    SensorType_TEROS54_VWC_D1 = 33,
-    SensorType_TEROS54_TEMP_D1 = 34,
-    SensorType_TEROS54_VWC_D2 = 35,
-    SensorType_TEROS54_TEMP_D2 = 36,
-    SensorType_TEROS54_VWC_D3 = 37,
-    SensorType_TEROS54_TEMP_D3 = 38,
-    SensorType_TEROS54_VWC_D4 = 39,
-    SensorType_TEROS54_TEMP_D4 = 40
+    SensorType_TEROS54_VWC_D1 = 47,
+    SensorType_TEROS54_TEMP_D1 = 48,
+    SensorType_TEROS54_VWC_D2 = 49,
+    SensorType_TEROS54_TEMP_D2 = 50,
+    SensorType_TEROS54_VWC_D3 = 51,
+    SensorType_TEROS54_TEMP_D3 = 52,
+    SensorType_TEROS54_VWC_D4 = 53,
+    SensorType_TEROS54_TEMP_D4 = 54
 } SensorType;
 
 typedef enum _SensorError {
