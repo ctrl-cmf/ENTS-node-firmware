@@ -70,14 +70,14 @@ enum SensorType {
   ALSMPM2F_VOLTAGE = 32;
 
   /** Teros54 profile probe, calibrated VWC and temperature at depth D1-D4 */
-  TEROS54_VWC_D1 = 33;
-  TEROS54_TEMP_D1 = 34;
-  TEROS54_VWC_D2 = 35;
-  TEROS54_TEMP_D2 = 36;
-  TEROS54_VWC_D3 = 37;
-  TEROS54_TEMP_D3 = 38;
-  TEROS54_VWC_D4 = 39;
-  TEROS54_TEMP_D4 = 40;
+  TEROS54_VWC_D1 = 47;
+  TEROS54_TEMP_D1 = 48;
+  TEROS54_VWC_D2 = 49;
+  TEROS54_TEMP_D2 = 50;
+  TEROS54_VWC_D3 = 51;
+  TEROS54_TEMP_D3 = 52;
+  TEROS54_VWC_D4 = 53;
+  TEROS54_TEMP_D4 = 54;
 }
 
 enum SensorError {

@@ -27,7 +27,7 @@ typedef enum _EnabledSensor {
     EnabledSensor_WATERMARK200TS = 12,
     EnabledSensor_EDU0157 = 13,
     EnabledSensor_ALSMPM2F = 14,
-    EnabledSensor_Teros54 = 15
+    EnabledSensor_Teros54 = 16
 } EnabledSensor;
 
 typedef enum _Uploadmethod {
